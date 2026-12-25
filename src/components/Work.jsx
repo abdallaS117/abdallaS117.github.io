@@ -107,7 +107,7 @@ export default function Work() {
       <div className="container">
         <div className="section-head">
           <p className="kicker">More shipped work</p>
-          <h2 className="section-title">Eleven more apps.<br /><span className="grad">Hover to play.</span></h2>
+          <h2 className="section-title">Ten more apps.<br /><span className="grad">Hover to play.</span></h2>
           <p className="section-sub">Client projects across education, health, commerce and kids. Every card is a real build running on demo data.</p>
         </div>
         <div className="filters" role="tablist">

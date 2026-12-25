@@ -8,7 +8,7 @@ export const profile = {
 }
 
 export const stats = [
-  { value: 13, suffix: '', label: 'Apps shipped' },
+  { value: 12, suffix: '', label: 'Apps shipped' },
   { value: 2, suffix: '', label: 'Full platforms' },
   { value: 6, suffix: '+', label: 'Industries' },
   { value: 100, suffix: '%', label: 'Arabic & RTL ready' },
@@ -17,7 +17,7 @@ export const stats = [
 export const stack = [
   'Flutter', 'Dart', 'React', 'TypeScript', 'NestJS', 'Prisma', 'PostgreSQL', 'Firebase',
   'Bloc / Cubit', 'GetX', 'Clean Architecture', 'REST APIs', 'Payments', 'Maps',
-  'Real-time chat', 'Push notifications', 'Impeller shaders', 'i18n · RTL',
+  'Real-time chat', 'Push notifications', 'i18n · RTL',
 ]
 
 export const featured = [
@@ -67,7 +67,7 @@ export const featured = [
   },
 ]
 
-export const categories = ['All', 'Education', 'Health', 'Commerce', 'Lifestyle', 'Kids', 'UI']
+export const categories = ['All', 'Education', 'Health', 'Commerce', 'Lifestyle', 'Kids']
 
 export const apps = [
   {
@@ -120,16 +120,11 @@ export const apps = [
     blurb: 'Scan an exam QR, review answer sheets and upload the grading in seconds.',
     tags: ['Flutter', 'QR scanner', 'Uploads'],
   },
-  {
-    id: 'glass', name: 'Glass UI Demo', cat: 'UI', accent: '#a78bfa',
-    blurb: 'Liquid-glass effects rendered with custom shaders: blend, blur, refraction.',
-    tags: ['Flutter', 'Shaders', 'Impeller'],
-  },
 ].map((a, i) => {
   const file = String(i + 1).padStart(2, '0') + '_' + {
     learning: 'learning_academy', 'teacher-platform': 'teacher_platform', 'teacher-assistant': 'teacher_assistant',
     'book-store': 'book_store', 'doctor-finder': 'doctor_finder', yoga: 'yoga_community', 'kids-world': 'kids_world',
-    babysitter: 'babysitter_booking', 'card-agent': 'card_sales_agent', institute: 'institute_assistant', glass: 'glass_ui_demo',
+    babysitter: 'babysitter_booking', 'card-agent': 'card_sales_agent', institute: 'institute_assistant',
   }[a.id]
   return { ...a, video: `${BASE}media/${file}.mp4`, poster: `${BASE}media/${file}.jpg` }
 })
