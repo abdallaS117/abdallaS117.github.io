@@ -8,8 +8,8 @@ export const profile = {
 }
 
 export const stats = [
-  { value: 12, suffix: '', label: 'Apps shipped' },
-  { value: 2, suffix: '', label: 'Full platforms' },
+  { value: 14, suffix: '', label: 'Apps shipped' },
+  { value: 4, suffix: '', label: 'Full platforms' },
   { value: 6, suffix: '+', label: 'Industries' },
   { value: 100, suffix: '%', label: 'Arabic & RTL ready' },
 ]
@@ -56,6 +56,8 @@ export const featured = [
       'Nakl connects shipment owners with heavy-transport companies. Owners publish a load for free; companies browse open shipments, hold one, pay a small commission and instantly unlock the owner’s contact. First payment wins, so every load gets exactly one carrier.',
     video: `${BASE}media/nakl.mp4`,
     poster: `${BASE}media/nakl.jpg`,
+    showcase: `${BASE}media/nakl_showcase.mp4`,
+    showcasePoster: `${BASE}media/nakl_showcase.jpg`,
     logo: `${BASE}brand/nakl.png`,
     steps: [
       ['Publish', 'Truck type, cargo, weight, route and date'],
@@ -64,6 +66,55 @@ export const featured = [
       ['Connect', 'Call or WhatsApp the owner, load closes'],
     ],
     platforms: ['Flutter app', 'React dashboard', 'NestJS API'],
+  },
+  {
+    id: 'lingora',
+    name: 'Lingora',
+    tagline: 'Teach yours. Learn theirs.',
+    kicker: 'Language-exchange platform',
+    accent: '#8b7dff',
+    accent2: '#e35bd8',
+    description:
+      'Lingora pairs people who want to learn each other’s language. Learners find a partner, propose a swap, chat live and jump on a voice call; when they are ready, their partner scores their skills and signs a level certificate that lives on their profile. Rooms and study groups keep every language busy.',
+    showcase: `${BASE}media/lingora.mp4`,
+    showcasePoster: `${BASE}media/lingora.jpg`,
+    video: `${BASE}media/lingora_phone.mp4`,
+    poster: `${BASE}media/lingora_phone.jpg`,
+    logo: `${BASE}brand/lingora.png`,
+    goals: [
+      ['Match', 'Partners who teach what you want to learn'],
+      ['Swap', 'Propose an exchange; your partner accepts'],
+      ['Talk', 'Real-time chat in both languages'],
+      ['Call', 'One-tap voice calls over WebRTC'],
+      ['Certify', 'Partners score skills and sign your level'],
+      ['Gather', 'Rooms and study groups for every language'],
+    ],
+    platforms: ['Flutter app', 'React admin console', 'NestJS + Prisma API', 'Firebase realtime', 'WebRTC'],
+  },
+  {
+    id: 'lamaa',
+    name: 'Lamaa',
+    arabic: 'لمعة',
+    tagline: 'A sparkling car, without leaving home.',
+    kicker: 'On-demand car wash',
+    accent: '#38bdf8',
+    accent2: '#0e9bc0',
+    description:
+      'Lamaa brings the car wash to the customer. Pick a wash, your car and extras, drop a pin, and the nearest free washer gets a countdown offer. Both sides follow every step live on the map, the washer sees their earnings, the customer rates the shine, and admins run it all from a live console.',
+    showcase: `${BASE}media/lamaa.mp4`,
+    showcasePoster: `${BASE}media/lamaa.jpg`,
+    video: `${BASE}media/lamaa_phone.mp4`,
+    poster: `${BASE}media/lamaa_phone.jpg`,
+    logo: `${BASE}brand/lamaa.png`,
+    goals: [
+      ['Order', 'Wash type, car, add-ons and a pin on the map'],
+      ['Dispatch', 'The nearest free washer gets the job'],
+      ['Track', 'On the way, arrived, washing, done, live'],
+      ['Earn', 'Washers see every pound after commission'],
+      ['Rate', 'Stars and feedback after every wash'],
+      ['Run', 'Live map, orders, prices and analytics'],
+    ],
+    platforms: ['Flutter customer + washer app', 'React admin console', 'NestJS + Prisma API', 'Maps', 'Arabic / English'],
   },
 ]
 

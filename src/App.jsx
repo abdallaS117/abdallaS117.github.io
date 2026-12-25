@@ -2,9 +2,9 @@ import { useEffect, useState } from 'react'
 import { motion, useScroll, useSpring } from 'framer-motion'
 import Lenis from 'lenis'
 import Hero from './components/Hero'
-import { Guidenia, Nakl } from './components/Featured'
+import { Guidenia, Nakl, Showcase } from './components/Featured'
 import Work from './components/Work'
-import { profile, stack } from './data'
+import { profile, stack, featured } from './data'
 
 function Nav() {
   const [solid, setSolid] = useState(false)
@@ -21,6 +21,8 @@ function Nav() {
         <nav>
           <a href="#guidenia">Guidenia</a>
           <a href="#nakl">Nakl</a>
+          <a href="#lingora">Lingora</a>
+          <a href="#lamaa">Lamaa</a>
           <a href="#work">Work</a>
           <a href="#contact" className="nav__cta">Let’s talk</a>
         </nav>
@@ -125,6 +127,8 @@ export default function App() {
         <Marquee />
         <Guidenia />
         <Nakl />
+        <Showcase app={featured[2]} index={3} />
+        <Showcase app={featured[3]} index={4} />
         <Work />
         <Process />
         <Contact />

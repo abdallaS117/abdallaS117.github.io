@@ -1,6 +1,6 @@
 # Portfolio
 
-React + Vite portfolio showcasing Guidenia, Nakl and ten more Flutter apps with live demo videos.
+React + Vite portfolio showcasing Guidenia, Nakl, Lingora, Lamaa and ten more Flutter apps with live demo videos.
 
 - Edit text, apps and links in `src/data.js`.
 - Demo videos and posters live in `public/media/`.

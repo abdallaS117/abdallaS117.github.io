@@ -51,7 +51,7 @@ export default function Hero() {
           </h1>
           <motion.p className="hero__sub" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.9 }}>
             I design and build polished Flutter apps and the platforms behind them, from travel
-            and logistics marketplaces to education, health and kids products. Twelve of them, right here.
+            and logistics marketplaces to education, health and kids products. Fourteen of them, right here.
           </motion.p>
           <motion.div className="hero__cta" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.05 }}>
             <a href="#guidenia" className="btn btn--primary">See the work <span aria-hidden>↓</span></a>

@@ -8,7 +8,7 @@ const rise = {
   show: (i = 0) => ({ opacity: 1, y: 0, transition: { delay: i * 0.08, duration: 0.8, ease: [0.2, 0.9, 0.2, 1] } }),
 }
 
-function Cinema({ src, poster }) {
+export function Cinema({ src, poster }) {
   const ref = useRef(null)
   const [playing, setPlaying] = useState(false)
   const start = () => {
@@ -130,6 +130,52 @@ export function Nakl() {
           <div className="nakl__halo" />
           <Phone video={n.video} poster={n.poster} autoPlay className="phone--xl" />
         </motion.div>
+      </div>
+      <motion.div className="container cinema-wrap" style={{ '--acc': '#5b8cff' }} initial={{ opacity: 0, scale: 0.94 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true, margin: '-80px' }} transition={{ duration: 1 }}>
+        <Cinema src={n.showcase} poster={n.showcasePoster} />
+      </motion.div>
+    </section>
+  )
+}
+
+export function Showcase({ app, index }) {
+  const a = app
+  return (
+    <section className={`feature feature--show feature--${a.id}`} id={a.id} style={{ '--acc': a.accent, '--acc2': a.accent2 }}>
+      <div className="show__glow" aria-hidden="true" />
+      <div className="container">
+        <motion.div className="feature__head" initial="hidden" whileInView="show" viewport={{ once: true, margin: '-80px' }}>
+          <motion.span className="badge badge--acc" variants={rise}>★ Featured · {String(index).padStart(2, '0')}</motion.span>
+          <motion.div className="brand-row" variants={rise} custom={1}>
+            <img src={a.logo} alt="" className="brand-logo brand-logo--acc" />
+            <div>
+              <p className="kicker">{a.kicker}</p>
+              <h2 className="feature__title">{a.name}{a.arabic && <> <span className="arabic arabic--acc">{a.arabic}</span></>}</h2>
+            </div>
+          </motion.div>
+          <motion.p className="feature__tagline acc" variants={rise} custom={2}>{a.tagline}</motion.p>
+          <motion.p className="feature__desc" variants={rise} custom={3}>{a.description}</motion.p>
+        </motion.div>
+
+        <motion.div initial={{ opacity: 0, scale: 0.94 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true, margin: '-80px' }} transition={{ duration: 1 }}>
+          <Cinema src={a.showcase} poster={a.showcasePoster} />
+        </motion.div>
+
+        <div className="show__split">
+          <motion.ol className="goals goals--acc" initial="hidden" whileInView="show" viewport={{ once: true, margin: '-60px' }}>
+            {a.goals.map(([t, d], i) => (
+              <motion.li key={t} variants={rise} custom={i}>
+                <span className="goals__n">{String(i + 1).padStart(2, '0')}</span>
+                <div><strong>{t}</strong><p>{d}</p></div>
+              </motion.li>
+            ))}
+          </motion.ol>
+          <motion.div className="show__phone" initial={{ opacity: 0, y: 60, rotate: -4 }} whileInView={{ opacity: 1, y: 0, rotate: 3 }} viewport={{ once: true, margin: '-80px' }} transition={{ duration: 1.1, ease: [0.2, 0.9, 0.2, 1] }}>
+            <div className="show__halo" />
+            <Phone video={a.video} poster={a.poster} autoPlay className="phone--xl" />
+          </motion.div>
+        </div>
+        <ul className="chips chips--acc">{a.platforms.map((p) => <li key={p}>{p}</li>)}</ul>
       </div>
     </section>
   )
