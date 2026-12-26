@@ -14,9 +14,9 @@ export const profile = {
 }
 
 export const stats = [
+  { value: 25, suffix: '+', label: 'Apps built' },
   { value: 4, suffix: '', label: 'Full platforms' },
   { value: 6, suffix: '+', label: 'Industries' },
-  { value: 100, suffix: '%', label: 'Arabic & RTL ready' },
 ]
 
 export const stack = [
