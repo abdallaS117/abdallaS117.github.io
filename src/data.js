@@ -5,10 +5,15 @@ export const profile = {
   name: 'Abdallah Samir',
   role: 'Mobile & Full-Stack Engineer',
   github: 'https://github.com/abdallaS117',
+  email: 'abdallahsamirhussain@gmail.com',
+  phone: '+20 121 135 8298',
+  phoneRaw: '201211358298',
+  linkedin: 'https://www.linkedin.com/in/abdalla-samir-a01421292',
+  location: 'Cairo, Egypt',
+  cv: BASE + 'cv/Abdalla_Samir_CV.pdf',
 }
 
 export const stats = [
-  { value: 14, suffix: '', label: 'Apps shipped' },
   { value: 4, suffix: '', label: 'Full platforms' },
   { value: 6, suffix: '+', label: 'Industries' },
   { value: 100, suffix: '%', label: 'Arabic & RTL ready' },

@@ -19,11 +19,7 @@ function Nav() {
       <div className="container nav__in">
         <a href="#top" className="logo"><span className="logo__mark">A</span><span>{profile.name.split(' ')[0]}<b>.dev</b></span></a>
         <nav>
-          <a href="#guidenia">Guidenia</a>
-          <a href="#nakl">Nakl</a>
-          <a href="#lingora">Lingora</a>
-          <a href="#lamaa">Lamaa</a>
-          <a href="#work">Work</a>
+          <a href={profile.cv} download className="nav__cta">CV ↓</a>
           <a href="#contact" className="nav__cta">Let’s talk</a>
         </nav>
       </div>
@@ -79,11 +75,22 @@ function Contact() {
           Have an app in mind?<br /><span className="grad">Let’s build it.</span>
         </motion.h2>
         <p>Mobile apps, dashboards and the APIs behind them, designed and shipped end to end.</p>
-        <a className="btn btn--primary btn--big" href={profile.github} target="_blank" rel="noreferrer">Find me on GitHub ↗</a>
+        <div className="contact__actions">
+          <a className="btn btn--primary btn--big" href={`mailto:${profile.email}`}>Email me</a>
+          <a className="btn btn--ghost btn--big" href={profile.cv} download>Download CV ↓</a>
+        </div>
+        <ul className="contact__list">
+          <li><span>Email</span><a href={`mailto:${profile.email}`}>{profile.email}</a></li>
+          <li><span>Phone</span><a href={`tel:+${profile.phoneRaw}`}>{profile.phone}</a></li>
+          <li><span>WhatsApp</span><a href={`https://wa.me/${profile.phoneRaw}`} target="_blank" rel="noreferrer">Chat on WhatsApp ↗</a></li>
+          <li><span>LinkedIn</span><a href={profile.linkedin} target="_blank" rel="noreferrer">abdalla-samir ↗</a></li>
+          <li><span>GitHub</span><a href={profile.github} target="_blank" rel="noreferrer">abdallaS117 ↗</a></li>
+          <li><span>Location</span><b>{profile.location}</b></li>
+        </ul>
       </div>
       <footer className="footer container">
         <span>© {new Date().getFullYear()} {profile.name}</span>
-        <span>Built with React · Framer Motion</span>
+        <span>{profile.location}</span>
       </footer>
     </section>
   )

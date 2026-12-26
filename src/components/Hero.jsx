@@ -56,6 +56,7 @@ export default function Hero() {
           <motion.div className="hero__cta" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.05 }}>
             <a href="#guidenia" className="btn btn--primary">See the work <span aria-hidden>↓</span></a>
             <a href={profile.github} target="_blank" rel="noreferrer" className="btn btn--ghost">GitHub ↗</a>
+            <a href={profile.cv} download className="btn btn--ghost">Download CV ↓</a>
           </motion.div>
           <motion.dl className="stats" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.2 }}>
             {stats.map((s) => (
