@@ -19,7 +19,7 @@ function Nav() {
       <div className="container nav__in">
         <a href="#top" className="logo"><span className="logo__mark">A</span><span>{profile.name.split(' ')[0]}<b>.dev</b></span></a>
         <nav>
-          <a href={profile.cv} download className="nav__cta">CV ↓</a>
+          <a href={profile.cv} download className="nav__cta nav__cta--cv">CV ↓</a>
           <a href="#contact" className="nav__cta">Let’s talk</a>
         </nav>
       </div>
